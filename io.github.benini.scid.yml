@@ -25,7 +25,7 @@ modules:
       - type: git
         url: https://github.com/tcltk/tcl.git
         tag: core-8-6-17
-        commit: 433df5b20a8bd6957c3bda981c83d65202eb7de7
+        commit: 94fa9e84f1014da3b5569c0ee9794b825ff103ff
 
   - name: tk # latest stable tk, required for scid
     subdir: unix
